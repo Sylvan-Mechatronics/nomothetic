@@ -2178,11 +2178,11 @@ wheels = [
 
 [[package]]
 name = "types-pyserial"
-version = "3.5.0.20261030"
+version = "3.5.0.20261206"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/73/54/3e46467007f7d5d9f37965c3aed5be4ee09bbb9b9233058c8e4ef4e0d953/types_pyserial-3.5.0.20261030.tar.gz", hash = "sha256:121ba5a8020063f1e0722417502f7f35b6b589b343045284eba94cc7cf43435f", size = 21284, upload-time = "2026-10-30T07:50:14.026Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7a/95/101267def0bcd5d486274c6ec26a03e2c4c484e3b7e5a6b34cf35f63cae8/types_pyserial-3.5.0.20261206.tar.gz", hash = "sha256:5297466bdf54df12b205f917e8c61e011b9c7acd74430285852a7adc2caa2cf7", size = 21475, upload-time = "2026-12-06T09:35:53.182Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/12/99/38461c380841e79ac0f709c1d32fa6c768f572f8ac3e3c773ec6ac7526dd/types_pyserial-3.5.0.20261030-py3-none-any.whl", hash = "sha256:313d7391a2afba9e757b2f6da756677573dd1d07c445a239d4c1a409d7dd4001", size = 25370, upload-time = "2026-10-30T07:50:12.968Z" },
+    { url = "https://files.pythonhosted.org/packages/42/c1/2abbc1538a9aca77a1b42457e2f0dfa14b10d6c6d468cdf6b7e8830a26ce/types_pyserial-3.5.0.20261206-py3-none-any.whl", hash = "sha256:0c40f4aef6c9c47d6a0490b53c485f536ad5e9b4cca0c72fd5fe77d7111fb9d0", size = 25402, upload-time = "2026-12-06T09:35:52.437Z" },
 ]
 
 [[package]]
